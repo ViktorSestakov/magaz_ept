@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="Model" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="Orders2">
+    <Key>
+      <PropertyRef Name="ID_Заказа" />
+    </Key>
+    <Property Name="ID_Заказа" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="ID_Пользователя" Type="Int32" />
+    <Property Name="ID_Продукта" Type="Int32" />
+    <NavigationProperty Name="Product" Relationship="Self.FK_Orders2_Product" FromRole="Orders2" ToRole="Product" />
+    <NavigationProperty Name="User" Relationship="Self.FK_Orders2_User" FromRole="Orders2" ToRole="User" />
+  </EntityType>
+  <EntityType Name="Product">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Название" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Цена" Type="Decimal" Precision="19" Scale="4" />
+    <Property Name="Количество" Type="Int32" />
+    <NavigationProperty Name="Orders2" Relationship="Self.FK_Orders2_Product" FromRole="Product" ToRole="Orders2" />
+  </EntityType>
+  <EntityType Name="sysdiagrams">
+    <Key>
+      <PropertyRef Name="diagram_id" />
+    </Key>
+    <Property Name="name" Type="String" MaxLength="128" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="principal_id" Type="Int32" Nullable="false" />
+    <Property Name="diagram_id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="version" Type="Int32" />
+    <Property Name="definition" Type="Binary" MaxLength="Max" FixedLength="false" />
+  </EntityType>
+  <EntityType Name="User">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="FIO" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Login" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Password" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Role" Type="Boolean" />
+    <NavigationProperty Name="Orders2" Relationship="Self.FK_Orders2_User" FromRole="User" ToRole="Orders2" />
+  </EntityType>
+  <Association Name="FK_Orders2_Product">
+    <End Role="Product" Type="Self.Product" Multiplicity="0..1" />
+    <End Role="Orders2" Type="Self.Orders2" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Product">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="Orders2">
+        <PropertyRef Name="ID_Продукта" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Orders2_User">
+    <End Role="User" Type="Self.User" Multiplicity="0..1" />
+    <End Role="Orders2" Type="Self.Orders2" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="User">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="Orders2">
+        <PropertyRef Name="ID_Пользователя" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="Entities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="Orders2" EntityType="Self.Orders2" />
+    <EntitySet Name="Product" EntityType="Self.Product" />
+    <EntitySet Name="sysdiagrams" EntityType="Self.sysdiagrams" />
+    <EntitySet Name="User" EntityType="Self.User" />
+    <AssociationSet Name="FK_Orders2_Product" Association="Self.FK_Orders2_Product">
+      <End Role="Product" EntitySet="Product" />
+      <End Role="Orders2" EntitySet="Orders2" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Orders2_User" Association="Self.FK_Orders2_User">
+      <End Role="User" EntitySet="User" />
+      <End Role="Orders2" EntitySet="Orders2" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

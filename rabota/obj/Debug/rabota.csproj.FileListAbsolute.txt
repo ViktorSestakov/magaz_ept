@@ -1,0 +1,73 @@
+C:\Users\328-11\Desktop\Удилов\Новая папка (11)\rabota\rabota\obj\Debug\rabota.csproj.AssemblyReference.cache
+C:\Users\328-11\Desktop\Удилов\Новая папка (11)\rabota\rabota\obj\Debug\MainWindow.g.cs
+C:\Users\328-11\Desktop\Удилов\Новая папка (11)\rabota\rabota\obj\Debug\pages\AdminPage.g.cs
+C:\Users\328-11\Desktop\Удилов\Новая папка (11)\rabota\rabota\obj\Debug\pages\AutorisationPage.g.cs
+C:\Users\328-11\Desktop\Удилов\Новая папка (11)\rabota\rabota\obj\Debug\pages\LKPage.g.cs
+C:\Users\328-11\Desktop\Удилов\Новая папка (11)\rabota\rabota\obj\Debug\pages\ProductPage.g.cs
+C:\Users\328-11\Desktop\Удилов\Новая папка (11)\rabota\rabota\obj\Debug\pages\Register.g.cs
+C:\Users\328-11\Desktop\Удилов\Новая папка (11)\rabota\rabota\obj\Debug\App.g.cs
+C:\Users\328-11\Desktop\Удилов\Новая папка (11)\rabota\rabota\obj\Debug\rabota_Content.g.cs
+C:\Users\328-11\Desktop\Удилов\Новая папка (11)\rabota\rabota\obj\Debug\rabota_MarkupCompile.cache
+C:\Users\328-11\Desktop\Удилов\Новая папка (11)\rabota\rabota\obj\Debug\rabota_MarkupCompile.lref
+C:\Users\qqwert\Desktop\Программирование\Новая папка\rabota\rabota\obj\Debug\rabota.csproj.AssemblyReference.cache
+C:\Users\qqwert\Desktop\Программирование\Новая папка\rabota\rabota\obj\Debug\MainWindow.g.cs
+C:\Users\qqwert\Desktop\Программирование\Новая папка\rabota\rabota\obj\Debug\pages\AdminPage.g.cs
+C:\Users\qqwert\Desktop\Программирование\Новая папка\rabota\rabota\obj\Debug\pages\AutorisationPage.g.cs
+C:\Users\qqwert\Desktop\Программирование\Новая папка\rabota\rabota\obj\Debug\pages\LKPage.g.cs
+C:\Users\qqwert\Desktop\Программирование\Новая папка\rabota\rabota\obj\Debug\pages\ProductPage.g.cs
+C:\Users\qqwert\Desktop\Программирование\Новая папка\rabota\rabota\obj\Debug\pages\Register.g.cs
+C:\Users\qqwert\Desktop\Программирование\Новая папка\rabota\rabota\obj\Debug\App.g.cs
+C:\Users\qqwert\Desktop\Программирование\Новая папка\rabota\rabota\obj\Debug\rabota_Content.g.cs
+C:\Users\qqwert\Desktop\Программирование\Новая папка\rabota\rabota\obj\Debug\rabota_MarkupCompile.cache
+C:\Users\qqwert\Desktop\Программирование\Новая папка\rabota\rabota\obj\Debug\rabota_MarkupCompile.lref
+C:\Users\qqwert\Desktop\Программирование\Новая папка\rabota\rabota\bin\Debug\rabota.exe.config
+C:\Users\qqwert\Desktop\Программирование\Новая папка\rabota\rabota\bin\Debug\rabota.exe
+C:\Users\qqwert\Desktop\Программирование\Новая папка\rabota\rabota\bin\Debug\rabota.pdb
+C:\Users\qqwert\Desktop\Программирование\Новая папка\rabota\rabota\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\qqwert\Desktop\Программирование\Новая папка\rabota\rabota\bin\Debug\EntityFramework.dll
+C:\Users\qqwert\Desktop\Программирование\Новая папка\rabota\rabota\bin\Debug\ru\EntityFramework.SqlServer.resources.dll
+C:\Users\qqwert\Desktop\Программирование\Новая папка\rabota\rabota\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\qqwert\Desktop\Программирование\Новая папка\rabota\rabota\obj\Debug\MainWindow.baml
+C:\Users\qqwert\Desktop\Программирование\Новая папка\rabota\rabota\obj\Debug\pages\AdminPage.baml
+C:\Users\qqwert\Desktop\Программирование\Новая папка\rabota\rabota\obj\Debug\pages\AutorisationPage.baml
+C:\Users\qqwert\Desktop\Программирование\Новая папка\rabota\rabota\obj\Debug\pages\LKPage.baml
+C:\Users\qqwert\Desktop\Программирование\Новая папка\rabota\rabota\obj\Debug\pages\ProductPage.baml
+C:\Users\qqwert\Desktop\Программирование\Новая папка\rabota\rabota\obj\Debug\pages\Register.baml
+C:\Users\qqwert\Desktop\Программирование\Новая папка\rabota\rabota\obj\Debug\rabota.g.resources
+C:\Users\qqwert\Desktop\Программирование\Новая папка\rabota\rabota\obj\Debug\rabota.Properties.Resources.resources
+C:\Users\qqwert\Desktop\Программирование\Новая папка\rabota\rabota\obj\Debug\rabota.csproj.GenerateResource.cache
+C:\Users\qqwert\Desktop\Программирование\Новая папка\rabota\rabota\obj\Debug\rabota.csproj.CoreCompileInputs.cache
+C:\Users\qqwert\Desktop\Программирование\Новая папка\rabota\rabota\obj\Debug\rabota.csproj.Up2Date
+C:\Users\qqwert\Desktop\Программирование\Новая папка\rabota\rabota\obj\Debug\rabota.exe
+C:\Users\qqwert\Desktop\Программирование\Новая папка\rabota\rabota\obj\Debug\rabota.pdb
+C:\Users\viktor\Desktop\kal\rabota\bin\Debug\rabota.exe.config
+C:\Users\viktor\Desktop\kal\rabota\bin\Debug\rabota.exe
+C:\Users\viktor\Desktop\kal\rabota\bin\Debug\rabota.pdb
+C:\Users\viktor\Desktop\kal\rabota\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\viktor\Desktop\kal\rabota\bin\Debug\EntityFramework.dll
+C:\Users\viktor\Desktop\kal\rabota\bin\Debug\ru\EntityFramework.SqlServer.resources.dll
+C:\Users\viktor\Desktop\kal\rabota\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\viktor\Desktop\kal\rabota\obj\Debug\rabota.csproj.AssemblyReference.cache
+C:\Users\viktor\Desktop\kal\rabota\obj\Debug\MainWindow.g.cs
+C:\Users\viktor\Desktop\kal\rabota\obj\Debug\pages\AdminPage.g.cs
+C:\Users\viktor\Desktop\kal\rabota\obj\Debug\pages\AutorisationPage.g.cs
+C:\Users\viktor\Desktop\kal\rabota\obj\Debug\pages\LKPage.g.cs
+C:\Users\viktor\Desktop\kal\rabota\obj\Debug\pages\ProductPage.g.cs
+C:\Users\viktor\Desktop\kal\rabota\obj\Debug\pages\Register.g.cs
+C:\Users\viktor\Desktop\kal\rabota\obj\Debug\App.g.cs
+C:\Users\viktor\Desktop\kal\rabota\obj\Debug\rabota_Content.g.cs
+C:\Users\viktor\Desktop\kal\rabota\obj\Debug\rabota_MarkupCompile.cache
+C:\Users\viktor\Desktop\kal\rabota\obj\Debug\rabota_MarkupCompile.lref
+C:\Users\viktor\Desktop\kal\rabota\obj\Debug\MainWindow.baml
+C:\Users\viktor\Desktop\kal\rabota\obj\Debug\pages\AdminPage.baml
+C:\Users\viktor\Desktop\kal\rabota\obj\Debug\pages\AutorisationPage.baml
+C:\Users\viktor\Desktop\kal\rabota\obj\Debug\pages\LKPage.baml
+C:\Users\viktor\Desktop\kal\rabota\obj\Debug\pages\ProductPage.baml
+C:\Users\viktor\Desktop\kal\rabota\obj\Debug\pages\Register.baml
+C:\Users\viktor\Desktop\kal\rabota\obj\Debug\rabota.g.resources
+C:\Users\viktor\Desktop\kal\rabota\obj\Debug\rabota.Properties.Resources.resources
+C:\Users\viktor\Desktop\kal\rabota\obj\Debug\rabota.csproj.GenerateResource.cache
+C:\Users\viktor\Desktop\kal\rabota\obj\Debug\rabota.csproj.CoreCompileInputs.cache
+C:\Users\viktor\Desktop\kal\rabota\obj\Debug\rabota.csproj.Up2Date
+C:\Users\viktor\Desktop\kal\rabota\obj\Debug\rabota.exe
+C:\Users\viktor\Desktop\kal\rabota\obj\Debug\rabota.pdb

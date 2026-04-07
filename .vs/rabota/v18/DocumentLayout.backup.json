@@ -1,0 +1,72 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\viktor\\Desktop\\kal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{57F78FBD-1D1F-459B-802E-5BBB550B8513}|rabota\\rabota.csproj|c:\\users\\viktor\\desktop\\kal\\rabota\\pages\\register.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{57F78FBD-1D1F-459B-802E-5BBB550B8513}|rabota\\rabota.csproj|solutionrelative:rabota\\pages\\register.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57F78FBD-1D1F-459B-802E-5BBB550B8513}|rabota\\rabota.csproj|c:\\users\\viktor\\desktop\\kal\\rabota\\pages\\adminpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{57F78FBD-1D1F-459B-802E-5BBB550B8513}|rabota\\rabota.csproj|solutionrelative:rabota\\pages\\adminpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57F78FBD-1D1F-459B-802E-5BBB550B8513}|rabota\\rabota.csproj|c:\\users\\viktor\\desktop\\kal\\rabota\\pages\\autorisationpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{57F78FBD-1D1F-459B-802E-5BBB550B8513}|rabota\\rabota.csproj|solutionrelative:rabota\\pages\\autorisationpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Register.xaml",
+              "DocumentMoniker": "C:\\Users\\viktor\\Desktop\\kal\\rabota\\pages\\Register.xaml",
+              "RelativeDocumentMoniker": "rabota\\pages\\Register.xaml",
+              "ToolTip": "C:\\Users\\viktor\\Desktop\\kal\\rabota\\pages\\Register.xaml",
+              "RelativeToolTip": "rabota\\pages\\Register.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-07T18:21:19.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminPage.xaml",
+              "DocumentMoniker": "C:\\Users\\viktor\\Desktop\\kal\\rabota\\pages\\AdminPage.xaml",
+              "RelativeDocumentMoniker": "rabota\\pages\\AdminPage.xaml",
+              "ToolTip": "C:\\Users\\viktor\\Desktop\\kal\\rabota\\pages\\AdminPage.xaml",
+              "RelativeToolTip": "rabota\\pages\\AdminPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-07T18:21:17.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AutorisationPage.xaml",
+              "DocumentMoniker": "C:\\Users\\viktor\\Desktop\\kal\\rabota\\pages\\AutorisationPage.xaml",
+              "RelativeDocumentMoniker": "rabota\\pages\\AutorisationPage.xaml",
+              "ToolTip": "C:\\Users\\viktor\\Desktop\\kal\\rabota\\pages\\AutorisationPage.xaml",
+              "RelativeToolTip": "rabota\\pages\\AutorisationPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-07T18:21:16.352Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
